@@ -1,0 +1,194 @@
+// Breakpoints
+$bp-mini: 28em; // 288px
+$bp-small: 48em; // 768px
+$bp-medium: 64em; // 1024px
+$bp-large: 85.375em; // 1366px
+$bp-xlarge: 120em; // 1920px
+$bp-xxlarge: 160em; // 2560px
+
+
+/* Sets all to border-boxes */
+
+* {box-sizing:border-box}
+
+html, footer { background-color: #dbd4c3; }
+body {background-image: url("../img/floralpattern.avif");}
+main {border-radius: 15px;
+      background-color: #f2ecdf;
+      background-image: url("../img/paper.avif");
+      background-size: 100%;
+	display:inline-block; /* Prevents margin collapse */
+	margin-top: 20px;}
+img {	width: 80%;
+	margin: 0 10% 0 10%;
+	border-radius: 15px;	
+}
+.page-header {
+	display: block;
+	margin-top: 0;
+}
+
+.logo {
+  display: inline-block;
+  margin: 1% auto 0 auto;
+  height: auto;
+  max-width: 1500px;
+
+    @media (width <= 28em) {
+        width:95%;
+    }
+
+    @media (28em < width <= 48em) {
+        width: 95%;
+    }
+
+    @media (48em < width <= 64em) {
+        width: 75%;
+    }
+
+    @media (64em < width <= 85.375em) {
+        width: 70%;
+    }
+
+    @media (85.375em < width) {
+        width: 65%;
+    }
+
+}
+
+
+body {padding-bottom: 500px;}
+
+footer {font-size: 20px;
+border: 2px solid #000;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Fjalla One", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+a, p, li, strong, em, strong em, label {
+    font-family: "Mozilla Text", sans-serif;
+    text-align: start;
+}
+
+input {
+  font-size: 1em;
+}
+
+strong, em, strong em {
+    font-weight: 700;
+}
+
+/* Style inputs, select elements and textareas */
+
+form {
+ width: 100%;
+}
+
+.formcontainer {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  width: 100%;
+}
+
+.cf-turnstile{
+  margin-top: 10px;
+  margin-bottom: 10px;
+  margin-left: 0%;
+  margin-right: auto;
+}
+p.caption {
+text-align: center;
+}
+
+.formcontainer div, label, input{
+width: 100%;
+}
+
+.formcontainer input{
+border-radius: 5px;
+background-color: #faf8e8;
+}
+
+/* Submit Button */
+.formcontainer button{
+width: 50%;
+border-radius: 15px;
+border: 3px solid #faf8e8;
+height: 60px;
+color: white;
+background-color: #000000;
+margin: 0 auto 0 25%;
+}
+
+div.divcheck{
+ display: inline-flex;
+ flex-direction: row;
+}
+
+.divcheck input.check {
+ width: 5%;
+}
+
+.divcheck label{
+ width: auto;
+}
+
+input[type=text]:focus {
+  border: 3px solid #555;
+}
+
+
+/* Slide show CSS */
+
+.container img {width: 80%;
+border-radius: 50px;
+border: 5px solid black;
+margin-left: auto;
+margin-right: auto;
+}
+figcaption{
+font-size: 25px;
+text-align: center;
+padding: 10px;
+}
+.container {
+  position: relative;
+  width: 100%;
+}
+.container .slide-button {
+  position: absolute;
+  width: 5%;
+  height: 10%
+  top: 50%;
+  background-color: #555;
+  color: white;
+  font-size: 16px;
+  padding: 14px 26px 14px 16px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  top: 45%;
+}
+.container .display-left{
+  left: -2%;
+}
+
+.container .display-right{
+ right: -2%;
+}
+
+footer {
+  display: block;
+  width: 100%;
+}
+
+.footerchild { display: inline-block;
+width: 30%;
+
+}

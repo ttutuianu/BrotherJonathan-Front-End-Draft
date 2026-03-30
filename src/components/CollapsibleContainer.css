@@ -1,0 +1,43 @@
+
+/* ==========================================================================
+   FAQ Page - zindex: 1
+   ========================================================================== */
+.WebsiteColorPallete{ 
+    color: #F2D6BD;
+    color: #D9B959;
+    color: #D9C14A;
+    color: #73263A;
+    color: #402004;
+    color: #0D0C00;
+}
+
+   .collapsible-wrapper{
+    width: 100%;
+    max-width: 5000px;
+    background: white;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #F2D6BD;
+    overflow: hidden;
+}
+
+.collapsible-header{
+    padding: 15px 20px;
+    background: #fdfaf5;
+    transition: 0.3s ease;
+}
+
+.collapsible-header:hover {
+    background: #F2D6BD; /* Highlights when you hover! */
+}
+
+.collapsible-content {
+    padding: 20px;
+    border-top: 1px solid #eee;
+    animation: slideDown 0.3s ease-out; /* Adds a smooth feel */
+}
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}

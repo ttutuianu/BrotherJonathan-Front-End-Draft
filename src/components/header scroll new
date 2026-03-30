@@ -1,0 +1,55 @@
+import React, { useState, useEffect } from 'react';
+import './header.css';
+
+function HeaderBJP() {
+    const [scrollAmount, setScrollAmount] = useState(0);
+
+    useEffect(() => {
+        const handleScroll = () => {
+            // 📍 Throttle: Use requestAnimationFrame for high-performance scrolling
+            requestAnimationFrame(() => {
+                setScrollAmount(window.scrollY);
+            });
+        };
+
+        window.addEventListener("scroll", handleScroll, { passive: true });
+        return () => window.removeEventListener("scroll", handleScroll);
+    }, []);
+
+    // 📐 SETTINGS
+    const shrinkDistance = 500; // 📍 Increase this for a 'heavier', slower feel
+    const minHeight = 80;
+    const maxHeight = window.innerHeight;
+
+    // Calculate the percentage of the shrink (0 to 1)
+    const progress = Math.min(1, scrollAmount / shrinkDistance);
+    const currentHeight = maxHeight - (progress * (maxHeight - minHeight));
+
+    return (
+        <header 
+            className="pageHeader gradient" 
+            style={{ 
+                /* 📍 Direct injection into a CSS variable */
+                '--h-height': `${currentHeight}px`,
+                '--h-bg-opacity': progress
+            }}
+        >
+            <img 
+                className="logo" 
+                src="/img/banner_BJLogo.avif" 
+                alt="Brother Jonathan" 
+                style={{
+                    /* 📍 Scaling the logo based on progress */
+                    transform: `scale(${1 - (progress * 0.6)}) translateY(${progress * 20}px)`
+                }}
+            />
+
+            {/* 📍 Hide indicators as soon as we start moving */}
+            <div className="scroll-indicator" style={{ opacity: 1 - progress * 2 }}>
+                <div className="arrow"></div>
+            </div>
+        </header>
+    );
+}
+
+export default HeaderBJP;

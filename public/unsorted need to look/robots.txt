@@ -1,0 +1,6 @@
+User-agent: *
+Disallow:/img/
+Disallow:/privacypolicy/
+Disallow:/repeat/
+Disallow:/success/
+Disallow:/api/*

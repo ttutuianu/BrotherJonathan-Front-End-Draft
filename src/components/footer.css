@@ -1,0 +1,76 @@
+
+/* ==========================================================================
+   FOOTER CSS
+   ========================================================================== */
+.footerMain{
+	position: static;
+    padding-top: 10px; /*padding is distance from top of container to next element inside.*/
+	margin-top: 50px; /*MARGIN IS ALWAYS THE DISTANCE FROM THE ELEMENT ABOVE. no margin implies 0px*/
+	
+	display: flex !important;
+	background-color:#0D0C00;
+	text-decoration: none; 
+	width: 1;
+	align-items: stretch;  /*Align items on y-axis */
+	justify-content: space-around;  /*Justifies items on x-axis */
+	justify-items: center;
+    padding-bottom: 5px;
+    padding-left: 2%; 
+    padding-right: 2%;   
+}
+
+.footerSecondary{
+	display: flex !important;
+	background-color: #0D0C00; 
+	text-decoration: none; 
+	position: static;
+	width: 100%;
+	align-items: stretch; /*Align items on y-axis */
+	justify-content:right;  /*Justifies items on x-axis */
+    padding-bottom: 5px;
+    padding-left: 2%; 
+    padding-right: 2%; 
+	opacity: 1;
+}
+
+.footerColumn{
+	flex: 1;
+	justify-items: center;
+	
+}
+
+footer p{
+    color:#D9C14A;
+	font-size: larger;
+    font-weight:800; 
+	margin: 1%;
+	margin-bottom: 10px;
+	justify-self: left; 
+}
+
+footer a:hover {
+  color: #f7d427;
+  border-color: white 5px;
+  cursor:pointer;
+}
+
+.footerChild{
+    flex-direction: row;
+	list-style: none;
+	
+}
+
+.footerChild a{
+    color: #F2D6BD;
+	transition: color 0.3s ease-in-out;
+	text-decoration: none; 
+	margin-top: 20px;
+	
+}
+
+footer span {
+  color: rgba(242, 214, 189, .5);  
+  text-decoration: none; 
+
+}
+

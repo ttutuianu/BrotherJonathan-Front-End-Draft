@@ -1,0 +1,116 @@
+
+.pageHeader {
+    position: fixed;
+    top: 0;
+    width: 100vw;
+    z-index: 999;
+    
+    
+    height: var(--h-height, 100vh);
+    
+    /* 📍 THE SMOOTHING: A very fast linear transition removes the 'stutter' */
+    transition: height 0.1s linear, background-color 0.3s ease;
+    
+    background-color: rgba(72, 40, 24, var(--h-bg-opacity, 0));
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    overflow: visible;
+}
+
+.pageHeader.shrunk {
+    padding: 0px 0; 
+    background-color: rgba(72, 40, 24, 0.99); /* Darkens slightly on scroll */
+color: #0D0C00;
+max-height: 100px;
+}
+
+.pageHeader.shrunk .logo {
+    padding: 100px; 
+    width: 100px;      /* Adjust this to preferred "small" size */
+    max-width: 200px;
+    
+}
+
+.gradient {
+	background: #171C1F;
+	background: linear-gradient(180deg, rgba(23, 28, 31, .9) 20%, 
+										rgba(99, 145, 128, 0) 90%);                                   
+}
+
+
+.header {
+  color: white; 
+  text-decoration: none; 
+  transition: color 0.8s ease-in-out;
+  
+}
+
+
+.logo {
+    
+    padding: 10%;
+    display: block;
+    justify-self: center;
+    margin: 0;
+    max-height: 100vh;
+    max-width: 100vh;
+    width: 65%; /* Default for large screens */
+    transition: transform 0.1s linear;
+    padding-bottom: ;
+    
+   
+}
+
+
+@media (max-width: 28em) {
+    .logo { width: 95%; }
+}
+
+@media (min-width: 28.01em) and (max-width: 48em) {
+    .logo { width: 95%; }
+}
+
+@media (min-width: 48.01em) and (max-width: 64em) {
+    .logo { width: 75%; }
+}
+
+
+
+.scroll-indicator {
+    position: absolute;
+    bottom: 150px; /* 📍 Distance from the bottom of the screen */
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 10;
+}
+
+.arrow {
+    width: 20px;
+    height: 20px;
+    border-right: 4px solid #f5ce4e; /* 📍 Match your white 'BIG IDEAS' color */
+    border-bottom: 4px solid #f5ce4e;
+    transform: rotate(45deg);
+    
+    /* 📍 THE HOVER: Smooth bouncing animation */
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0) rotate(45deg);
+    }
+    40% {
+        transform: translateY(-10px) rotate(45deg);
+    }
+    60% {
+        transform: translateY(-5px) rotate(45deg);
+    }
+}
+
+
